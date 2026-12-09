@@ -3,7 +3,7 @@
 Interactive retail-sales dashboard built with **Streamlit + Plotly + pandas**.
 It lets an executive slice performance by date, region, category and customer segment, and surfaces an automated insight about what is driving (or hurting) profit.
 
-🔗 **Live app:** https://YOUR-APP-NAME.streamlit.app  ← *replace after deploying*
+🔗 **Live app:** https://executive-bi-dashboar-l9z5b3khyav2xuzhvlyxzh.streamlit.app/
 
 ## Screenshots
 
